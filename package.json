@@ -10,11 +10,11 @@
     "@tsconfig/node22": "^22.0.6",
     "@types/homey": "npm:homey-apps-sdk-v3-types@^0.3.12",
     "@types/node": "^22.20.1",
-    "eslint": "^10.7.0",
+    "eslint": "^10.16.0",
     "globals": "^17.7.0",
     "tsx": "^4.23.13",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.69.0"
+    "typescript-eslint": "^8.74.0"
   },
   "repository": {
     "type": "git",
