@@ -30,7 +30,7 @@
     "publish-app": "homey app publish && node scripts/sync-version.js"
   },
   "author": "Radovan Kepák",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "bugs": {
     "url": "https://github.com/bckp/com.niceforyou/issues"
   },
